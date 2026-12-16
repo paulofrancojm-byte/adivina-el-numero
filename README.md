@@ -28,7 +28,7 @@ Desarrollar un programa interactivo en Python que permita adivinar un número al
 
 ## 5. Entorno de desarrollo
 
-- Equipo: MacBook Air.
+- Equipo: MacBook.
 - Sistema operativo: macOS 27.2.1.
 - Lenguaje de programación: Python 3.15.2.
 - Editor de código: Visual Studio Code.
